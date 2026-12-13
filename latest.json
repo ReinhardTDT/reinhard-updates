@@ -1,0 +1,11 @@
+{
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScFdPVFN2dmV5R1pWbzhtYTI1eUVlMGsyUlZ3bW9rN3BQWVJPallvdmhtcjdtT2xsUjdNSG9iWGlxQnhZUkZvQ3ZOcWtROVpQRW5IdjBZL2JWY3hkT01nQ1JHWkN4Y2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYwMjE0CWZpbGU6UmVpbmhhcmQgQ29kZV8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKUms1eWZGUlpTU0NKUlJxanFSdHY0aTZ6L0lrTXpRZVp1My9MMmI5RVB3aFhRMUZwWkVReXJ5YXlyM3FkQXQ3QUZnSkNzckErU285RS9xc3piQUg3Q2c9PQo=",
+                                             "url":  "https://github.com/ReinhardTDT/reinhard-updates/releases/download/v0.3.0/Reinhard-Code-Setup.exe"
+                                         }
+                  },
+    "pub_date":  "2026-12-13T11:10:20Z",
+    "version":  "0.3.0",
+    "notes":  "Ações de mensagem fluidas (desfazer→composer, citar, apagar); IA pergunta antes de decidir (ask_user + modo Confirmar); Auto-update assinado (repo privado + releases públicos); Banner de update na abertura; Voz/terminal/drag-drop/Jailbreaks estáveis."
+}

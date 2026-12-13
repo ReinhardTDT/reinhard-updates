@@ -1,0 +1,37 @@
+Reinhard Code — Guia rápido de uso
+====================================
+
+O QUE FOI INSTALADO
+- Reinhard Code (este app): agente de código com IA no seu PC.
+- (Opcional) Ollama + modelo Qwen3 8B: a IA roda 100% local, sem custo e sem cota.
+- (Opcional) Whisper: ditado por voz com o microfone.
+
+PRIMEIRO USO (2 minutos)
+1. Abra o Reinhard Code pelo atalho da Área de Trabalho.
+2. Ele já abre no modo Combo 2X (DeepSeek V4.1 Flash Free), que tenta a nuvem
+   gratuita primeiro e cai para o modelo local do seu PC quando precisa —
+   ou seja, funciona mesmo sem nenhuma chave de API.
+3. Abra uma pasta de projeto na barra lateral (botão "Abrir pasta") para a IA
+   poder ler, criar e editar arquivos. Sem pasta aberta, ela só conversa.
+4. Na parte inferior, digite seu pedido e aperte Enter. Shift+Enter quebra linha.
+5. Anexe arquivos arrastando-os do Explorer para dentro da janela.
+
+MODELOS E PROVEDORES
+- A pílula com o nome do modelo (embaixo, à esquerda) abre a lista completa:
+  Combo 2X, modelos locais instalados no seu PC e provedores em nuvem conectados.
+- Para usar Claude/GPT/etc. na nuvem: Configurações → Provedores → colar a chave.
+- Em Configurações → Modelos locais dá para baixar outros modelos (Explorar)
+  e excluir os que não usa (libera espaço).
+
+DICAS
+- O botão "Jailbreaks" (embaixo do campo de texto) troca a persona do agente.
+- O painel da direita (botão no topo) mostra Ambiente, uso de tokens, saldo
+  das chaves e arquivos criados pela IA nesta conversa.
+- A aba Terminal do painel lateral guarda as saídas dos comandos da IA —
+  o chat fica limpo, só com um resumo de uma linha.
+- Arraste qualquer arquivo (imagem, PDF, código, .exe, pasta) para dentro
+  da janela para anexar à conversa.
+
+DESINSTALAR
+Configurações do Windows → Aplicativos → Reinhard Code → Desinstalar.
+Suas conversas e configurações ficam em %APPDATA%\com.reinhard.code.
